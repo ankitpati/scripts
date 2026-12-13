@@ -145,6 +145,7 @@ elsif OS.mac? then
     brew "go"
     brew "go-critic"
     brew "gojq"
+    brew "golangci-lint"
     brew "gonzo"
     brew "google-java-format"
     brew "gops"
