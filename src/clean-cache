@@ -32,6 +32,7 @@ rm -rf "$HOME/.m2/repository/"
 
 printf 'Removing the Python Cache...\n'
 rm -rf "$HOME/.pycache/"
+uv cache clean
 
 printf 'Removing the Go Cache...\n'
 go clean -cache
