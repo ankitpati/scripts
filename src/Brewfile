@@ -26,6 +26,7 @@ elsif OS.mac? then
     brew "arkade"
     brew "arp-scan"
     brew "arping"
+    brew "ast-grep"
     brew "astyle"
     brew "atlas"
     brew "automake"
