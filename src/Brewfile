@@ -465,6 +465,7 @@ elsif OS.mac? then
 end
 
 brew "actionlint"
+brew "ast-bro"
 brew "bazelisk"
 brew "blint"
 brew "buildifier"
