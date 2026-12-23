@@ -38,6 +38,7 @@ use constant {
 # precedence order (high to low) in case of multiple public keys for a host
 my $precedence      = 0;
 my %algo_precedence = map { $_ => $precedence++ } qw(
+    ssh-mldsa44-ed25519
     ssh-ed25519
     ecdsa-sha2-nistp521
     ecdsa-sha2-nistp256
